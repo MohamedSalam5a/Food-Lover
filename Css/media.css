@@ -1,0 +1,470 @@
+/* Mobile */
+@media screen and (max-width:639px) {
+    nav ul {
+        display: none;
+    }
+
+    .toogle {
+        display: block;
+    }
+
+    .drop-down {
+        display: block;
+    }
+
+    /* header */
+    .container {
+        width: 100%;
+        margin: auto;
+    }
+
+    #navbar img {
+        width: 60px;
+        margin-left: 10px;
+    }
+
+    .content-header h1 {
+        font-size: 18px;
+        margin-top: 30px;
+    }
+
+    .content-header p {
+        margin: 20px 0 30px;
+        font-size: 12px;
+    }
+
+
+
+
+    /* About */
+    #About {
+        height: auto;
+        display: flex;
+        justify-content: flex-start;
+        align-items: flex-start;
+    }
+
+    .content-about {
+        display: flex;
+        flex-direction: column;
+        justify-content: flex-start;
+        align-items: flex-start;
+        margin-left: 15px;
+    }
+
+    .content-about img {
+        display: none;
+    }
+
+    .title h2 {
+        font-size: 35px;
+        text-wrap: balance;
+        margin-bottom: 20px;
+    }
+
+    .title p {
+        color: #9a9a9a;
+        font-size: 15px;
+        font-weight: 600;
+    }
+
+    .content-about p {
+        margin-right: 2rem;
+    }
+
+    /* offers  */
+    #offers {
+        height: 100%;
+    }
+
+    #offers .offers-item {
+        flex-direction: column;
+    }
+
+    #offers .offers-item img {
+        width: 150px;
+    }
+
+    #offers .title h2 {
+        margin-top: 10px;
+    }
+
+    /* Menu */
+    #Menu {
+        background-color: #f4f2ed;
+        padding: 1.5rem;
+    }
+
+    .tit-center {
+        text-align: center;
+        margin-bottom: 15px;
+    }
+
+    .items-menu {
+        display: flex;
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .items-menu .menu-item {
+        margin: 15px 0;
+        justify-content: flex-start;
+    }
+
+    .items-menu .menu-item img {
+        width: 60px;
+        margin-right: 15px;
+    }
+
+    .items-menu .menu-item h3 {
+        font-size: 14px;
+        padding-bottom: 5px;
+        margin-bottom: 5px;
+    }
+
+    .items-menu .menu-item span {
+        right: 20px;
+        font-size: 12px;
+    }
+
+    #Menu .btn {
+        font-size: 14px;
+        padding: 8px 16px;
+        margin: 15px auto 0;
+    }
+
+    /* Daytime */
+
+
+    #Daytime .Daytime-items {
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        height: 100vh;
+    }
+
+    #Daytime .Daytime-items .daytime-item h3 {
+        font-size: 20px;
+
+    }
+
+    /* Contact */
+    #Contact .container {
+        width: 90%;
+    }
+
+    #Contact .contact-content {
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .contact-content form {
+        width: 100%;
+    }
+
+    #Contact .contact-content .contact-info {
+        width: 100%;
+    }
+
+    /* Footer */
+    #footer {
+        font-size: 12px;
+    }
+
+
+}
+
+
+
+
+
+
+
+
+
+/* ============================= */
+
+/* Sm */
+@media screen and (min-width:640px) and (max-width:768px) {
+    nav ul {
+        display: none;
+    }
+
+    .toogle {
+        display: block;
+    }
+
+    .drop-down {
+        display: block;
+    }
+
+    /* header */
+    .container {
+        width: 95%;
+        margin: auto;
+    }
+
+    #navbar img {
+        width: 80px;
+        margin-left: 15px;
+    }
+
+    .content-header h1 {
+        font-size: 30px;
+        margin-top: 30px;
+    }
+
+    .content-header p {
+        margin: 25px 0 35px;
+        font-size: 15px;
+    }
+
+    /*  */
+    /* About */
+    #About {
+        height: auto;
+        display: flex;
+        justify-content: flex-start;
+        align-items: flex-start;
+    }
+
+    .content-about {
+        display: flex;
+        flex-direction: column;
+        justify-content: flex-start;
+        align-items: flex-start;
+        margin-left: 15px;
+    }
+
+
+    .title h2 {
+        font-size: 35px;
+        text-wrap: balance;
+        margin-bottom: 20px;
+    }
+
+    .title p {
+        color: #9a9a9a;
+        font-size: 15px;
+        font-weight: 600;
+    }
+
+    .content-about p {
+        margin-right: 2rem;
+    }
+
+    .content-about img {
+        width: 90%;
+        margin-top: 20px;
+
+    }
+
+    /* offers  */
+    #offers {
+        height: 100%;
+    }
+
+    #offers .offers-item {
+        flex-direction: row;
+    }
+
+    #offers .offers-item img {
+        width: 160px;
+    }
+
+    #offers .title h2 {
+        margin-top: 10px;
+    }
+
+    /* Menu */
+    #Menu {
+        padding: 3rem;
+    }
+
+    .items-menu {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .items-menu .menu-item {
+        flex: 1 1 250px;
+        margin: 20px;
+    }
+
+    .items-menu .menu-item img {
+        width: 70px;
+    }
+
+    .items-menu .menu-item h3 {
+        font-size: 16px;
+    }
+
+    .items-menu .menu-item span {
+        font-size: 14px;
+    }
+
+    /* Daytime */
+    #Daytime .Daytime-items {
+        flex-direction: column;
+        align-items: center;
+        gap: 30px;
+        height: auto;
+    }
+
+    #Daytime .Daytime-items .daytime-item {
+        max-width: 90%;
+    }
+
+    #Daytime .Daytime-items .daytime-item img {
+        width: 100%;
+        margin-bottom: 10px;
+    }
+
+    #Daytime .Daytime-items .daytime-item h3 {
+        font-size: 18px;
+        margin: 10px 0 5px;
+    }
+
+    #Daytime .Daytime-items .daytime-item p {
+        font-size: 12px;
+        margin: 0;
+    }
+
+
+}
+
+
+
+/* ================================== */
+
+/* md */
+@media screen and (min-width:768px) and (max-width:1024px) {
+    nav ul {
+        display: block;
+    }
+
+    .toogle {
+        display: none;
+    }
+
+    .drop-down {
+        display: none;
+    }
+
+    nav ul {
+        display: flex;
+        margin-right: 10px;
+    }
+
+    .container {
+        width: 95%;
+        margin: auto;
+    }
+
+    /* about */
+
+    #About {
+        height: auto;
+        display: flex;
+        justify-content: space-around;
+        align-items: flex-start;
+
+    }
+
+    .content-about {
+        display: flex;
+        flex-direction: row;
+        justify-content: space-around;
+        align-items: center;
+        margin-left: 15px;
+    }
+
+    .content-about img {
+        width: 250px;
+        margin-top: 20px;
+
+    }
+
+    /*  */
+    #Menu {
+        padding: 1rem;
+    }
+
+    .items-menu {
+        display: flex;
+        flex-wrap: nowrap;
+        flex-direction: row;
+        justify-content: space-between;
+    }
+
+    .items-menu .menu-item {
+        flex: 1 1 200px;
+        margin: 20px;
+    }
+
+    .items-menu .menu-item img {
+        width: 70px;
+    }
+
+    .items-menu .menu-item h3 {
+        font-size: 16px;
+    }
+
+    .items-menu .menu-item span {
+        font-size: 14px;
+    }
+
+
+
+
+}
+
+/* ================================= */
+
+/* lg */
+@media screen and (min-width:1025px)and (max-width:1280px) {
+      .container {
+        width: 95%;
+        margin: auto;
+    }
+
+       #Menu {
+        padding: 1rem;
+    }
+
+    .items-menu {
+        display: flex;
+        flex-wrap: nowrap;
+        flex-direction: row;
+        justify-content: space-between;
+    }
+
+    .items-menu .menu-item {
+        flex: 1 1 200px;
+        margin: 20px;
+    }
+
+    .items-menu .menu-item img {
+        width: 70px;
+    }
+
+    .items-menu .menu-item h3 {
+        font-size: 16px;
+    }
+
+    .items-menu .menu-item span {
+        font-size: 14px;
+    }
+}
+
+/* ================================= */
+
+/* xl */
+@media screen and (min-width:1208px) {}
+
+/* ================================= */
+
+/* xxl */
+@media screen and (min-width:1536px) {}
